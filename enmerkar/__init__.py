@@ -1,4 +1,4 @@
 # -*- coding: utf-8 -*-
-from pkg_resources import get_distribution
+import importlib.metadata
 
-__version__ = get_distribution('enmerkar').version
+__version__ = importlib.metadata.version('enmerkar')
